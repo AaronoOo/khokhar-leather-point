@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Khokhar Leather Point - About</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="container" style="display:flex;align-items:center;gap:20px;">
+    
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    <div class="logo"> <img src="images/logo.png" class="logo-img"> </div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="jackets.html">Jackets</a>
+      <a href="footwear.html">Footwear</a>
+      <a href="accessories.html">Accessories</a>
+      <a href="sports.html">Sports</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search products...">
+      <button onclick="searchProducts(document.getElementById('searchInput').value)">Search</button>
+    </div>
+
+  </div>
+</header>
+
+
+<div class="container">
+
+  <section>
+    <h2>Our Story</h2>
+    <p>
+      Khokhar Leather Point was created for people who love the feel, smell, and look of real leather.
+      We mix modern luxury with traditional craftsmanship to build pieces that last.
+    </p>
+    <p>
+      From jackets and boots to footballs and gloves, every item is cut, stitched, and finished
+      with care. We work with selected tanneries and artisans who understand how leather should age
+      and move with you.
+    </p>
+    <img src="images/workshop.jpg" alt="Leather Workshop" class="story-image">
+  </section>
+
+  <section>
+    <h2>Craftsmanship & Materials</h2>
+    <p>
+      We focus on strong stitching, quality hardware, and comfortable fits. Our leather is chosen
+      for durability and character, so it looks better the more you use it.
+    </p>
+    <p>
+      Whether you are on a bike, in the city, or on the field, our leather is made to perform.
+    </p>
+  </section>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 Khokhar Leather Point. All rights reserved.</p>
+
+  <div class="social">
+    <a href="#">📸</a>
+    <a href="#">🎥</a>
+    <a href="#">💬</a>
+    <a href="#">📘</a>
+  </div>
+</footer>
+
+
+<script src="cart.js"></script>
+<script>
+  function toggleDarkMode() {
+    document.body.classList.toggle('dark');
+  }
+</script>
+
+</body>
+</html>

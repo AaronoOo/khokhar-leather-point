@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product - Khokhar Leather Point</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="products.js"></script>
+  <script src="cart.js"></script>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="container" style="display:flex;align-items:center;gap:20px;">
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <div class="logo"> <img src="images/logo.png" class="logo-img"> </div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="jackets.html">Jackets</a>
+      <a href="footwear.html">Footwear</a>
+      <a href="accessories.html">Accessories</a>
+      <a href="sports.html">Sports</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search products...">
+      <button onclick="searchProducts(document.getElementById('searchInput').value)">Search</button>
+    </div>
+  </div>
+</header>
+
+<!-- CONTENT -->
+<div class="container">
+
+  <section id="productSection">
+    <!-- Product loads here -->
+  </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>&copy; 2026 Khokhar Leather Point. All rights reserved.</p>
+  <div class="social">
+    <a href="#">📸</a>
+    <a href="#">🎥</a>
+    <a href="#">💬</a>
+    <a href="#">📘</a>
+  </div>
+</footer>
+
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const id = params.get("id");
+
+  const product = PRODUCTS.find(p => p.id === id);
+
+  const section = document.getElementById("productSection");
+
+  if (!product) {
+    section.innerHTML = "<p>Product not found.</p>";
+  } else {
+    section.innerHTML = `
+      <h2>${product.name}</h2>
+      <img src="${product.image}" alt="${product.name}" class="story-image">
+
+      <p>${product.description}</p>
+      <p class="price">$${product.price}</p>
+
+      <a class="btn" onclick="addToCart('${product.id}')">Add to Cart</a>
+    `;
+  }
+</script>
+
+</body>
+</html>

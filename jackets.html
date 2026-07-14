@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Khokhar Leather Point - Jackets</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="products.js"></script>
+  <script src="cart.js"></script>
+</head>
+
+<body>
+
+<header>
+  <div class="container" style="display:flex;align-items:center;gap:20px;">
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <div class="logo"> <img src="images/logo.png" class="logo-img"> </div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="jackets.html">Jackets</a>
+      <a href="footwear.html">Footwear</a>
+      <a href="accessories.html">Accessories</a>
+      <a href="sports.html">Sports</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search products...">
+      <button onclick="searchProducts(document.getElementById('searchInput').value)">Search</button>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+
+  <section>
+    <h2>Leather Jackets</h2>
+
+    <div class="product-grid" id="jacketsGrid"></div>
+
+  </section>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 Khokhar Leather Point. All rights reserved.</p>
+  <div class="social">
+    <a href="#">📸</a>
+    <a href="#">🎥</a>
+    <a href="#">💬</a>
+    <a href="#">📘</a>
+  </div>
+</footer>
+
+<script>
+  const grid = document.getElementById("jacketsGrid");
+
+  PRODUCTS.filter(p => p.category === "jackets").forEach(p => {
+    grid.innerHTML += `
+      <div class="product-card">
+        <img src="${p.image}" alt="${p.name}">
+        <h3>${p.name}</h3>
+        <p>${p.description}</p>
+        <p class="price">$${p.price}</p>
+        <a class="btn" onclick="addToCart('${p.id}')">Add to Cart</a>
+      </div>
+    `;
+  });
+</script>
+
+</body>
+</html>

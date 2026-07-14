@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Khokhar Leather Point - Home</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="products.js"></script>
+  <script src="cart.js"></script>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="container" style="display:flex;align-items:center;gap:20px;">
+    
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    <div class="logo"> <img src="images/logo.png" class="logo-img"> </div>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="jackets.html">Jackets</a>
+      <a href="footwear.html">Footwear</a>
+      <a href="accessories.html">Accessories</a>
+      <a href="sports.html">Sports</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search products...">
+      <button onclick="searchProducts(document.getElementById('searchInput').value)">Search</button>
+    </div>
+
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <h2>Premium Leather. Crafted With Soul.</h2>
+  <p>Jackets, footwear, accessories, and sports gear made from real leather.</p>
+  <a href="shop.html" class="btn">Explore Collection</a>
+</div>
+
+<!-- CONTENT -->
+<div class="container">
+
+  <section>
+    <h2>Shop by Category</h2>
+
+    <div class="product-grid">
+
+      <div class="product-card">
+        <img src="images/jacket-biker.jpg" alt="Jackets">
+        <h3>Jackets</h3>
+        <p>Premium biker, bomber, and hooded jackets.</p>
+        <a href="jackets.html" class="btn">View Jackets</a>
+      </div>
+
+      <div class="product-card">
+        <img src="images/boots.jpg" alt="Footwear">
+        <h3>Footwear</h3>
+        <p>Boots, dress shoes, and leather sneakers.</p>
+        <a href="footwear.html" class="btn">View Footwear</a>
+      </div>
+
+      <div class="product-card">
+        <img src="images/wallet.jpg" alt="Accessories">
+        <h3>Accessories</h3>
+        <p>Belts, wallets, bags, and more.</p>
+        <a href="accessories.html" class="btn">View Accessories</a>
+      </div>
+
+      <div class="product-card">
+        <img src="images/football.jpg" alt="Sports">
+        <h3>Sports Leather</h3>
+        <p>Footballs, gloves, and training gear.</p>
+        <a href="sports.html" class="btn">View Sports Gear</a>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>&copy; 2026 Khokhar Leather Point. All rights reserved.</p>
+  <div class="social">
+    <a href="#">📸</a>
+    <a href="#">🎥</a>
+    <a href="#">💬</a>
+    <a href="#">📘</a>
+  </div>
+</footer>
+
+</body>
+</html>
